@@ -105,7 +105,7 @@
 
     let isLetterOpen = false;
     let isLetterTyping = false;
-    const letterText = "Dear Niha,\n\nI coded this heartbeat for you...\n\nEvery line of code, every pixel, and every beat is a reminder of how much you mean to me.\n\nNo matter where life takes us, my heart will always run in an infinite loop for you, beating forever 💗.";
+    const letterText = "Dear Niha,\n\nI made this little heartbeat for you...\n\nEvery line of code, every pixel, and every beat is a reminder of how much you mean to me.\n\nJust a heart that continues to choose you, over and over again, with every single beat.\n\nNo matter where life takes us, my heart will always run in an infinite loop for you, beating forever 🫂💗.";
 
     function openLetter() {
         if (isLetterOpen) return;
